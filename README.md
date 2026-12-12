@@ -19,9 +19,10 @@
 
 | Projet | Description | Technologies |
 |---|---|---|
+| [**Facial Emotion Recognition**](https://github.com/Chaoui-Khalil/Facial-Expression-Recognition) · [🌐 démo](https://facial-expression-recognition-khalil.streamlit.app/) | Reconnaissance des émotions sur des visages avec des CNN : comparaison de fonctions de perte sur CK+, JAFFE et RAF-DB, et application web avec photo ou caméra | Python, TensorFlow, OpenCV, Streamlit |
 | [**CLIP Image Search**](https://github.com/Chaoui-Khalil/clip-image-search) · [🌐 démo](https://clip-image-search-khalil.streamlit.app/) | Moteur de recherche d'images sémantique : on décrit une image en une phrase (ou on donne une image) et il retrouve les plus proches. Évalué avec Recall@K | Python, PyTorch, CLIP, Streamlit |
-| [**Darija Text Summarization**](https://github.com/Chaoui-Khalil/darija-text-summarization) | Résumé automatique d'articles en dialecte marocain : annotation hybride (API Gemini + validation manuelle) de 12 000 articles, fine-tuning d'AraT5v2, déploiement FastAPI avec interface Angular | Python, NLP, AraT5v2, FastAPI, Angular |
-| [**Credit Card Fraud Detection**](https://github.com/Chaoui-Khalil/credit-card-fraud-detection) | Détection de transactions bancaires frauduleuses : traitement des données et algorithmes de classification | Python, Scikit-learn, Pandas |
+| [**Darija Text Summarization**](https://github.com/Chaoui-Khalil/darija-text-summarization) · [🌐 démo](https://chaouikhalil-darija-summarizer.hf.space) | Résumé automatique d'articles en dialecte marocain : annotation hybride (API Gemini + validation manuelle) de 12 000 articles, fine-tuning d'AraT5v2, déploiement FastAPI avec interface Angular | Python, NLP, AraT5v2, FastAPI, Angular |
+| [**Credit Card Fraud Detection**](https://github.com/Chaoui-Khalil/credit-card-fraud-detection) · [🌐 démo](https://credit-card-fraud-detection-ojtgn6gc9ejjzee7gdvumz.streamlit.app/) | Détection de transactions bancaires frauduleuses : traitement des données et algorithmes de classification | Python, Scikit-learn, Pandas |
 
 
 
